@@ -1,0 +1,33 @@
+project:
+  title: Visual Defect Detection for Manufacturing Quality Control
+  team: C2R-28
+  use_case: 26
+
+dataset:
+  name: MVTec AD
+  root: datasets/bottle        # contains the 'bottle' category folder
+  category: bottle
+
+preprocessing:
+  resize: 256
+  center_crop: 224
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+model:
+  backbone: wide_resnet50_2
+  layers: [layer2, layer3]
+  pre_trained: true
+  coreset_sampling_ratio: 0.1
+  num_neighbors: 9
+
+training:
+  train_batch_size: 4
+  eval_batch_size: 4
+  num_workers: 0
+
+paths:
+  models: models
+  outputs: outputs
+  heatmaps: heatmaps
+  logs: logs

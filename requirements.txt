@@ -1,0 +1,14 @@
+# Install PyTorch with CUDA FIRST (see README), then:
+#   python -m pip install -r requirements.txt
+# torch==2.14.1+cu126
+# torchvision==0.29.1+cu126
+anomalib==2.7.1
+opencv-python==5.1.0.95
+scikit-learn==1.9.1
+streamlit==1.67.0
+numpy
+pillow
+matplotlib
+pandas
+pyyaml
+tabulate
