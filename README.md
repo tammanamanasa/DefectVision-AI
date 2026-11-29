@@ -85,3 +85,20 @@ Average over all 15 MVTec AD categories, WideResNet-50, 10% coreset: image AUROC
 `src\` code (data validation, preprocessing, model setup, training, testing, inference, outputs, evaluation),
 `app.py` web app, `config.yaml` settings, `datasets\` data, `models\` trained model,
 `outputs\` results, `heatmaps\` heatmaps, `logs\` logs.
+
+---
+
+## 🎥 Project Demo
+
+Watch the complete working demonstration of **DefectVision AI**, showcasing the Streamlit application, image upload, defect detection, anomaly scores, heatmaps, and visual analysis.
+
+**Demo Video:** [Watch DefectVision AI – Live Application Demo]https://drive.google.com/file/d/1JduGiIETqfEImxmiUDA0Wha3TSc23NZR/view?usp=sharing
+
+### Demo Highlights
+- Dashboard and model performance metrics
+- Uploading bottle images for defect detection
+- Identifying normal and defective products
+- Anomaly score visualization
+- Defect heatmaps and predicted boundaries
+- Dataset Explorer and Evaluation results
+
